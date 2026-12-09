@@ -1,0 +1,251 @@
+/* General Styling */
+
+body {
+  background-color: #eaf2f8;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 30px;
+}
+
+/* Main Container */
+.container {
+  width: 80%;
+  margin: auto;
+}
+
+/* Header */
+
+.header {
+  background-color: #3186c3;
+  color: white;
+  text-align: center;
+  padding: 30px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.header p {
+  color: #8bb9e8;
+  font-size: 12px;
+}
+
+.menu {
+  margin-top: 25px;
+}
+
+.menu a {
+  display: inline-block;
+  color: white;
+  text-decoration: none;
+  background-color: #23174d;
+  padding: 8px 15px;
+  margin: 5px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+/* About Me */
+
+.about {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.about h2 {
+  color: #18375e;
+  font-size: 18px;
+  border-bottom: 10px;
+}
+
+.about-content {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.about-content img {
+  width: 85px;
+  height: 85px;
+  border-radius: 80%;
+}
+
+.about-text h3 {
+  color: #24476d;
+  font-size: 13px;
+}
+
+.about-text p {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.about-text button {
+  background-color: #1763a5;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.about-text button a {
+  text-decoration: none;
+  color: white;
+}
+
+/* My Skills */
+
+.skills {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.skills h2 {
+  color: #18375e;
+  font-size: 18px;
+}
+
+.skills p {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.skills-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.skills-content div {
+  width: 25%;
+}
+
+.skills-content h3 {
+  color: #2876b5;
+  font-size: 13px;
+}
+
+.skills-content p {
+  font-size: 11px;
+}
+
+/* Experience */
+
+.experience {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.experience h2 {
+  color: #18375e;
+  font-size: 18px;
+}
+
+.experince-item {
+  display: flex;
+  align-items: center;
+  border-left: 4px solid skyblue;
+  padding: 15px;
+  margin-bottom: 15px;
+  gap: 15px;
+}
+
+.experince-item img {
+  width: 40px;
+  height: 40px;
+}
+
+.experince-item h3 {
+  color: #24476d;
+  font-size: 13px;
+}
+.experince-item h4 {
+  color: #2876b5;
+  font-size: 12px;
+}
+
+.experince-item p {
+  color: #64748b;
+  font-size: 11px;
+}
+
+/* Contact Me*/
+
+.contact {
+  background-color: #3186c3;
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 30px 20px 15px;
+}
+
+.contact h2 {
+  color: white;
+  font-size: 18px;
+  border-bottom: 1px solid lightblue;
+  padding-bottom: 10px;
+}
+
+.contact p {
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+
+.contact button {
+  background-color: #5b9bc9;
+  border: none;
+  padding: 10px 15px;
+  margin-right: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.contact button a {
+  color: white;
+  text-decoration: none;
+  font-size: 12px;
+}
+
+/* FOOTER */
+
+.footer {
+  background-color: #294d80;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 20px;
+}
+
+.footer p {
+  color: white;
+  font-size: 11px;
+  margin: 0;
+}
+
+.menu a:hover {
+  color: #8bb9e8;
+}
+
+.about-text button:hover {
+  background-color: #18375e;
+}
+
+.contact button:hover {
+  background-color: #18375e;
+}
+
+.contact a {
+  color: white;
+  text-decoration: none;
+}
